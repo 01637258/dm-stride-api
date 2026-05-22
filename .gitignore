@@ -1,0 +1,10 @@
+dataset/
+dataset_v2/
+scripts/
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+backend/outputs/*
+!backend/outputs/.gitkeep
